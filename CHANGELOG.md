@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-02 — 1.1.6+ — Google recenze v panelech ze siti
+
+- Panel ze socialni site umi Google recenze (napojeny ucet "Google recenze") a ma treti rozlozeni "Odznak s hodnocenim". Nastaveni vzhledu se nemeni; pribyly tridy pro vlastni CSS: `.social-feed--badge`, `.social-feed__summary`, `.social-feed__score`, `.social-feed__stars`, `.social-feed__count`, `.social-feed__author`, `.social-feed__avatar` (karta recenze ma `data-kind="review"`, panel `data-platform="google"`). Hvezdicky maji barvu textu; jinou jim date pres `.social-feed__stars { color: ... }`. Navod: doplnen seznam trid.
+
 ## 2026-11-27 — 1.1.1+ — rozlozeni "minimal" respektuje barvy, tmavy preset
 
 - Hlavicka v rozlozeni "minimal" uz neni pruhledna (pri posunu pod ni prosvital obsah): ma barvu stranky, a kdyz je vyplnena "Barva pozadi hlavicky" nebo jeji prechod, pouzije se ta. Paticka "minimal" kresli spodni pruh pruhledne jen do chvile, nez vyplnite barvu spodniho pruhu nebo jeho textu – pak se pouziji. Preset "Pulnocni medena" nove zapina tmavy rezim a jako hlavni barvu nese svetlou med (tmava mela na tmavem pozadi kontrast 2,8 : 1). Tridy ani promenne se nemeni. Navod: beze zmeny postupu, jen pocitejte s tim, ze barvy hlavicky a spodniho pruhu plati ve vsech rozlozenich.

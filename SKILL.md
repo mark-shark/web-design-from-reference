@@ -194,10 +194,12 @@ ostatni zahodi. `customJs`, ktery by font pridal dynamicky, to nepokryje.
 .footer-newsletter, .site-footer, .footer-bottom
 .footer-legal, .footer-legal__withdraw, .footer-legal__toggle, .footer-legal__list   (pravni odkazy spodni listy)
 .social-links, .social-links__link                 (ikony siti v paticce)
-.social-feed, .social-feed--grid, .social-feed--row   (panel prispevku ze socialni site)
+.social-feed, .social-feed--grid, .social-feed--row, .social-feed--badge   (panel prispevku ze socialni site / Google recenzi)
 .social-feed__header, .social-feed__intro, .social-feed__list, .social-feed__item
 .social-feed__link, .social-feed__media, .social-feed__badge, .social-feed__title
 .social-feed__text, .social-feed__meta, .social-feed__follow
+.social-feed__summary, .social-feed__score, .social-feed__stars, .social-feed__count   (Google recenze: celkove hodnoceni)
+.social-feed__author, .social-feed__avatar   (Google recenze: autor na karte, data-kind="review")
   atributy: data-platform (koren), data-aspect="square|portrait|landscape" a data-kind (na __item)
 # Sekce prodejni stranky (hero, vyhody, cenik, FAQ, reference, odpocet, karta produktu, tlacitko do funnelu)
 .block-hero, .block-hero--right, .block-hero--left, .block-hero--background
