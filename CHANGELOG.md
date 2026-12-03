@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-03 — 1.1.8+ — Design webu: zlom nahledu 1080 px
+
+- Nahled vpravo se meni na tlacitko "Nahled a napoveda" pod 1080 px (driv 1100 px), stejne jako zbytek administrace; "Vybirat casti" je pod touto sirkou ve vychozim stavu vypnute. V navodu opravena sirka v casti o nahledu.
+
 ## 2026-12-03 — 1.1.8+ — Design webu: klik na cast webu
 
 - Klik na hlavicku, tlacitko, text, sekci hlavni stranky, paticku nebo pozadi v nahledu otevre v zalozce Doladit jen nastaveni te casti ("Vsechna nastaveni" vrati cely seznam); stejne casti jsou tlacitka "Upravit cast webu" v Zakladu. Prepinac "Vybirat casti" nad nahledem: vypnuty = web se da prochazet. Pole, tokeny ani presety se nezmenily. Navod: doplnen postup hledani nastaveni klikem.
