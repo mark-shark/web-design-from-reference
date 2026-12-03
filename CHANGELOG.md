@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-03 — 1.1.8+ — Design webu: navrh a Zverejnit
+
+- Zmeny na strance Design webu se ukladaji jako navrh (do vteriny, samy) a na web jdou az tlacitkem Zverejnit. Pribyla tlacitka Zpet / Znovu, Zahodit navrh a po zverejneni Vratit predchozi vzhled. Pole, tokeny ani presety se nezmenily. Navod: kroky "uloz" prepsany na "zverejni", doplnena cast o navrhu.
+
 ## 2026-12-03 — 1.1.8+ — Design webu: Sablony / Zaklad / Doladit / Vlastni kod
 
 - Stranka Design webu ma misto sedmi zalozek ctyri: Sablony (presety), Zaklad (12 hlavnich voleb), Doladit (vsechna pole v rozbalovacich skupinach), Vlastni kod. Pole, tokeny ani presety se nezmenily. Zmena barvy v Zakladu prebarvi i pole se stejnou barvou. Navod: prepsana cast "Kde to na strance je" a poradi "nejdriv Zaklad, potom Doladit".
