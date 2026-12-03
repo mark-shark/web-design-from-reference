@@ -508,8 +508,11 @@ kdyz na to nekdo narazi.
 
 ## 6. Overeni — vzdy na skutecnem webu
 
-Nahled v administraci ukazuje barvy, pismo i vlastni CSS, ale **vlastni JS
-v nem zamerne nebezi**. Kontroluj na webu, ne jen v nahledu.
+Nahled v administraci je od 2026-12-03 skutecny web s navrhem vzhledu (da se
+proklikat, prepnout na sirku mobilu a tabletu; bez nastavene adresy nahledu
+zustava zjednodusena ukazka). Ukazuje barvy, pismo i vlastni CSS, ale **vlastni
+JS, mereni, vyskakovaci okna a cookie lista v nem zamerne nebezi**. Po
+zverejneni kontroluj na webu, ne jen v nahledu.
 
 Rychla kontrola v konzoli prohlizece na webu:
 
@@ -646,7 +649,7 @@ a `[...document.querySelectorAll('footer a[aria-label]')].map(a=>a.getAttribute(
 Co administrace neumi overit za tebe:
 
 - **Nahled v administraci a web nejsou totez.** Nahled nespousti vlastni JS,
-  nema skutecne terminy rezervaci ani skutecne produkty v prikladech.
+  mereni, vyskakovaci okna ani cookie listu.
   Konecna kontrola je vzdy na webu (sekce 6).
 - **Mala napoveda u sekce a velka napoveda (`/help/cs.html`) maji stejne
   informace.** Kdyz si odporuji, plati chovani webu — ohlas to jako chybu

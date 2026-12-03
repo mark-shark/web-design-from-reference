@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-03 — 1.1.8+ — Design webu: skutecny web v nahledu
+
+- Nahled vpravo na strance Design webu ukazuje skutecny web s navrhem (obnova do vteriny, prepinac Mobil / Tablet / Pocitac, da se proklikat, tlacitko Nacist znovu). Kod z administrace (vlastni JS, mereni, vyskakovaci okna, cookie lista) v nem nebezi. Bez nastavene adresy nahledu zustava zjednodusena ukazka. Pole, tokeny ani presety se nezmenily. Navod: cast o nahledu prepsana.
+
 ## 2026-12-03 — 1.1.8+ — Design webu: navrh a Zverejnit
 
 - Zmeny na strance Design webu se ukladaji jako navrh (do vteriny, samy) a na web jdou az tlacitkem Zverejnit. Pribyla tlacitka Zpet / Znovu, Zahodit navrh a po zverejneni Vratit predchozi vzhled. Pole, tokeny ani presety se nezmenily. Navod: kroky "uloz" prepsany na "zverejni", doplnena cast o navrhu.
