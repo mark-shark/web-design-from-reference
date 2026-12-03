@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-03 — 1.1.8+ — Design webu: klik na cast webu
+
+- Klik na hlavicku, tlacitko, text, sekci hlavni stranky, paticku nebo pozadi v nahledu otevre v zalozce Doladit jen nastaveni te casti ("Vsechna nastaveni" vrati cely seznam); stejne casti jsou tlacitka "Upravit cast webu" v Zakladu. Prepinac "Vybirat casti" nad nahledem: vypnuty = web se da prochazet. Pole, tokeny ani presety se nezmenily. Navod: doplnen postup hledani nastaveni klikem.
+
 ## 2026-12-03 — 1.1.8+ — Design webu: skutecny web v nahledu
 
 - Nahled vpravo na strance Design webu ukazuje skutecny web s navrhem (obnova do vteriny, prepinac Mobil / Tablet / Pocitac, da se proklikat, tlacitko Nacist znovu). Kod z administrace (vlastni JS, mereni, vyskakovaci okna, cookie lista) v nem nebezi. Bez nastavene adresy nahledu zustava zjednodusena ukazka. Pole, tokeny ani presety se nezmenily. Navod: cast o nahledu prepsana.
