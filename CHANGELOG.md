@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-03 — 1.1.8+ — Design webu: Sablony / Zaklad / Doladit / Vlastni kod
+
+- Stranka Design webu ma misto sedmi zalozek ctyri: Sablony (presety), Zaklad (12 hlavnich voleb), Doladit (vsechna pole v rozbalovacich skupinach), Vlastni kod. Pole, tokeny ani presety se nezmenily. Zmena barvy v Zakladu prebarvi i pole se stejnou barvou. Navod: prepsana cast "Kde to na strance je" a poradi "nejdriv Zaklad, potom Doladit".
+
 ## 2026-12-02 — 1.1.6+ — Google recenze v panelech ze siti
 
 - Panel ze socialni site umi Google recenze (napojeny ucet "Google recenze") a ma treti rozlozeni "Odznak s hodnocenim". Nastaveni vzhledu se nemeni; pribyly tridy pro vlastni CSS: `.social-feed--badge`, `.social-feed__summary`, `.social-feed__score`, `.social-feed__stars`, `.social-feed__count`, `.social-feed__author`, `.social-feed__avatar` (karta recenze ma `data-kind="review"`, panel `data-platform="google"`). Hvezdicky maji barvu textu; jinou jim date pres `.social-feed__stars { color: ... }`. Navod: doplnen seznam trid.

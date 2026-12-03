@@ -56,7 +56,7 @@ navrat do puvodniho stavu. Bez tohohle kroku nezacinej.
 
 ### Umi nastaveni (a proto to do CSS nepis)
 
-**Kde to na strance je (od 2026-11-13):** vlevo zalozky **Presety, Barvy, Pismo, Tvary a rozlozeni, Hlavicka a paticka, Sekce webu, Vlastni kod**, vpravo zivy nahled, ktery zustava na ocich pri posouvani (pod 1100 px se otevre tlacitkem "Nahled a napoveda"). Skupiny nize tedy najdes takto: Barvy, Stavove barvy, Pozadi, Rezim webu = **Barvy**; Typografie a Nadpisy a popisky sekci = **Pismo**; tlacitka, vzhled prvku a rozlozeni = **Tvary a rozlozeni**; hlavicka a paticka = **Hlavicka a paticka**; barvy a rozlozeni sekci, animace a formular newsletteru = **Sekce webu**; CSS/JS = **Vlastni kod**. Aktualni zalozka je v adrese (`?tab=colors`). Neulozene zmeny maji na zalozce tecku.
+**Kde to na strance je (od 2026-12-03):** nahore ctyri zalozky. **Sablony** = galerie presetu. **Zaklad** = dvanact hlavnich voleb (rezim, hlavni / doplnkova barva, pozadi, text, pismo nadpisu a textu, velikost nadpisu, zaobleni tlacitek a karet, sirka obsahu, mezery mezi sekcemi). **Doladit** = vsechny skupiny z tabulky nize jako rozbalovaci sekce (otevrena je nejvys jedna). **Vlastni kod** = CSS/JS a seznam promennych. Vpravo zivy nahled (pod 1100 px tlacitko "Nahled a napoveda"). **Pozor na Zaklad:** zmena barvy tam prebarvi i pole stejneho druhu (plocha s plochou, text s textem; barva znacky plochy a zvyrazneni), ktera mela stejnou barvu, a nikdy jine pole Zakladu (pod polem se ukaze kolik); kdyz chces zmenit jen jedno pole, udelej to v Doladit. Pri prepisu podle predlohy proto nejdriv Zaklad, potom Doladit. Aktualni zalozka je v adrese (`?tab=basic`, `?tab=advanced`); stare adresy (`?tab=colors`) otevrou odpovidajici skupinu v Doladit. Neulozene zmeny maji na zalozce i u skupiny tecku.
 
 | Skupina | Co lze nastavit |
 |---|---|
@@ -342,8 +342,8 @@ Uplny seznam s popisem je rozbalovaci **primo pod editorem** v zalozce
 "Vlastni kod".
 
 **Kde co je:** „Svetly / tmavy rezim" ma vlastni sekci **„Rezim webu"**
-na zacatku zalozky Barvy — prepni ho drive, nez zacnes ladit barvy. Galerie presetu je
-prvni zalozka **Presety**; po kliknuti na „Pouzit" se zmena hned ukaze v nahledu vedle (ulozi se az tlacitkem Ulozit). Presety maji i vlastni polozku **Presety vzhledu** v menu Web → Vzhled (seznam, prejmenovani, razeni, mazani vlastnich) a tlacitko **Pouzit v Designu**, ktere otevre Design webu s vyplnenym presetem.
+jako prvni volba v Zakladu a prvni skupina v Doladit — prepni ho drive, nez zacnes ladit barvy. Galerie presetu je
+prvni zalozka **Sablony**; po kliknuti na „Pouzit" se zmena hned ukaze v nahledu vedle (ulozi se az tlacitkem Ulozit). Presety maji i vlastni polozku **Presety vzhledu** v menu Web → Vzhled (seznam, prejmenovani, razeni, mazani vlastnich) a tlacitko **Pouzit v Designu**, ktere otevre Design webu s vyplnenym presetem.
 
 **Kontrola, ze preset opravdu sedi:** karta v galerii, ktera odpovida
 soucasnym hodnotam, ma odznak **Aktivni**; nad galerii je radek s jejim
