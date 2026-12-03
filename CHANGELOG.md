@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-03 — 1.1.9+ — Design webu: odkaz na obsah sekce
+
+- Po kliknuti na sekci hlavni stranky v nahledu je nad nastavenim casti i tlacitko "Upravit obsah sekce" (otevre editor slideru, kategorii, clanku, log, obchodu nebo stranky). Prehled Webu ukazuje skutecnou hlavni stranku misto mapy. Nastaveni vzhledu se nemeni; v navodu doplnena veta u vyberu casti.
+
 ## 2026-12-03 — 1.1.8+ — Design webu: zlom nahledu 1080 px
 
 - Nahled vpravo se meni na tlacitko "Nahled a napoveda" pod 1080 px (driv 1100 px), stejne jako zbytek administrace; "Vybirat casti" je pod touto sirkou ve vychozim stavu vypnute. V navodu opravena sirka v casti o nahledu.

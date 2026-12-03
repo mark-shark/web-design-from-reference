@@ -510,7 +510,8 @@ kdyz na to nekdo narazi.
 
 Nahled v administraci je od 2026-12-03 skutecny web s navrhem vzhledu. Klik na
 cast webu (hlavicka, tlacitko, text, sekce, paticka, pozadi) otevre vlevo jen
-jeji nastaveni; s vypnutym „Vybirat casti" se da web proklikat. Jde prepnout
+jeji nastaveni (u sekce hlavni stranky i tlacitko „Upravit obsah sekce", ktere
+vede do editoru jejiho obsahu); s vypnutym „Vybirat casti" se da web proklikat. Jde prepnout
 na sirku mobilu a tabletu ( bez nastavene adresy nahledu
 zustava zjednodusena ukazka). Ukazuje barvy, pismo i vlastni CSS, ale **vlastni
 JS, mereni, vyskakovaci okna a cookie lista v nem zamerne nebezi**. Po
