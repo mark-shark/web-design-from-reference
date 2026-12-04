@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-04 — 1.1.9+ — Menu: siroka karta s podpolozkami a animace
+
+- Web → Vzhled → Menu → Zobrazeni na webu ma nove nastaveni karty s podpolozkami (mala / na sirku obsahu / pres celou stranku), animaci, rychlost, prubeh, postupne najizdeni polozek a ztmaveni stranky. Podpolozky siroke karty nesou nadpis sloupce, sdeleni, obrazek a zvyraznenou kartu. Design webu se nemeni; v navodu pribyly tridy `.submenu-*`, tridy `menu--*` na `.main-menu` a promenne `--submenu-duration`, `--submenu-easing`, `--submenu-max-width`.
+
 ## 2026-12-03 — 1.1.9+ — Design webu: odkaz na obsah sekce
 
 - Po kliknuti na sekci hlavni stranky v nahledu je nad nastavenim casti i tlacitko "Upravit obsah sekce" (otevre editor slideru, kategorii, clanku, log, obchodu nebo stranky). Prehled Webu ukazuje skutecnou hlavni stranku misto mapy. Nastaveni vzhledu se nemeni; v navodu doplnena veta u vyberu casti.

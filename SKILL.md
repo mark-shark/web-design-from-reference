@@ -157,6 +157,16 @@ ostatni zahodi. `customJs`, ktery by font pridal dynamicky, to nepokryje.
 
 ```
 .header, .main-menu
+.submenu-card, .submenu-mega, .submenu-mega-inner, .submenu-mega-columns, .submenu-mega-column,
+.submenu-mega-heading, .submenu-mega-link, .submenu-mega-title, .submenu-mega-description,
+.submenu-mega-thumb, .submenu-mega-promos, .submenu-mega-promo, .submenu-mega-promo-title,
+.submenu-mega-promo-image (karta s podpolozkami v menu, jen desktop; .submenu-card = mala
+                          karta, .submenu-mega = siroka. Sirka a animace se voli ve Web →
+                          Vzhled → Menu → Zobrazeni na webu, ne v CSS; na <nav class="main-menu">
+                          pak jsou tridy menu--submenu-card|container|full, menu--anim-*,
+                          menu--speed-*, menu--ease-*, menu--stagger, menu--backdrop.
+                          Promenne: --submenu-duration, --submenu-easing, --submenu-max-width;
+                          --submenu-inset = okraj obsahu hlavicky, meri ho web sam)
 .language-switcher, .language-switcher--header, .language-switcher--menu,
 .language-switcher__link, .language-switcher__flag,
 .language-switcher--dropdown, .language-switcher--flags, .language-switcher__toggle, .language-switcher__menu,
