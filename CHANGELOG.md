@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-04 — 1.1.9+ — Menu: polozka jen jako tlacitko, upresneni trid
+
+- Volba „Položka s podpoložkami je jen tlačítko“ vykresli polozku jako `<button class="menu-item">`; vlastni CSS ma cilit `.main-menu .menu-item`, ne `.main-menu a`. V navodu doplneny tridy `menu--mega`, `menu--animated` a promenna `--submenu-inset`; `.submenu-card` nese i seznam na telefonu.
+
 ## 2026-12-04 — 1.1.9+ — Menu: siroka karta s podpolozkami a animace
 
 - Web → Vzhled → Menu → Zobrazeni na webu ma nove nastaveni karty s podpolozkami (mala / na sirku obsahu / pres celou stranku), animaci, rychlost, prubeh, postupne najizdeni polozek a ztmaveni stranky. Podpolozky siroke karty nesou nadpis sloupce, sdeleni, obrazek a zvyraznenou kartu. Design webu se nemeni; v navodu pribyly tridy `.submenu-*`, tridy `menu--*` na `.main-menu` a promenne `--submenu-duration`, `--submenu-easing`, `--submenu-max-width`.

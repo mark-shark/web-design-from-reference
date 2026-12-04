@@ -160,11 +160,13 @@ ostatni zahodi. `customJs`, ktery by font pridal dynamicky, to nepokryje.
 .submenu-card, .submenu-mega, .submenu-mega-inner, .submenu-mega-columns, .submenu-mega-column,
 .submenu-mega-heading, .submenu-mega-link, .submenu-mega-title, .submenu-mega-description,
 .submenu-mega-thumb, .submenu-mega-promos, .submenu-mega-promo, .submenu-mega-promo-title,
-.submenu-mega-promo-image (karta s podpolozkami v menu, jen desktop; .submenu-card = mala
-                          karta, .submenu-mega = siroka. Sirka a animace se voli ve Web →
+.submenu-mega-promo-image (karta s podpolozkami v menu; .submenu-card = mala karta i seznam
+                          na telefonu, .submenu-mega = siroka, jen od 1024 px. Sirka a animace se voli ve Web →
                           Vzhled → Menu → Zobrazeni na webu, ne v CSS; na <nav class="main-menu">
                           pak jsou tridy menu--submenu-card|container|full, menu--anim-*,
-                          menu--speed-*, menu--ease-*, menu--stagger, menu--backdrop.
+                          menu--speed-*, menu--ease-*, menu--stagger, menu--backdrop, menu--mega (siroka
+                          karta), menu--animated. Polozka s podpolozkami muze byt <button class="menu-item">
+                          misto <a> (volba „jen tlacitko“) – cilte .main-menu .menu-item, ne .main-menu a.
                           Promenne: --submenu-duration, --submenu-easing, --submenu-max-width;
                           --submenu-inset = okraj obsahu hlavicky, meri ho web sam)
 .language-switcher, .language-switcher--header, .language-switcher--menu,
