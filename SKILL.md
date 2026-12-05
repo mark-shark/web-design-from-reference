@@ -572,6 +572,15 @@ Presety se pri importu jen pridavaji, nic neprepisuji.
 Soucasti presetu **nejsou** obrazky na pozadi (media se mezi weby neprenaseji)
 a texty newsletteru.
 
+**Stavba uvodni stranky (od 2026-12-05):** pri ulozeni presetu lze zaskrtnout
+**Prilozit stavbu uvodni stranky**. Preset si zapamatuje typy, poradi,
+rozlozeni a pocet polozek bloku zverejnenych stranek na hlavni strance - zadne
+texty, odkazy, obrazky ani vybrane zaznamy. Po pouziti presetu nabidne
+administrace **Zalozit z nich stranku**; do existujici stranky se sekce vlozi
+tlacitkem **Vlozit sekce z presetu**. Nic se neulozi bez ulozeni stranky.
+V nahledu stoji na miste chybejiciho obrazku ramecek
+`.block-image-placeholder` s doporucenymi rozmery; zverejneny web ho nema.
+
 > Preset ze souboru muze nest cizi CSS/JS, ktery se po pouziti spusti na webu.
 > Importuj jen soubory z duveryhodneho zdroje — administrace na to pri importu
 > upozorni.

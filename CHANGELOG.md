@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-05 — 1.1.10+ — Preset muze nest stavbu uvodni stranky
+
+- Pri ulozeni presetu lze prilozit stavbu uvodni stranky (jen typy a rozlozeni bloku, bez obsahu) a po pouziti z ni zalozit stranku. Navod popisuje postup v casti 7 a novou tridu `.block-image-placeholder` (ramecek misto chybejiciho obrazku, jen v nahledu).
+
 ## 2026-12-05 — 1.1.10+ — Animace pri scrollovani: casovani a volba u bloku a sekci
 
 - Design → Animace ma nove zpozdeni, prubeh a rozestup; u kazdeho bloku stranky a sekce hlavni stranky se voli druh animace (mimo Design webu, preset ho nenese). V navodu pribyly promenne `--reveal-delay`, `--reveal-easing`, `--reveal-stagger` a atribut `data-anim`.
