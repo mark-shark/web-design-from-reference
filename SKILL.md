@@ -71,7 +71,13 @@ navrat do puvodniho stavu. Bez tohohle kroku nezacinej.
 | Rozlozeni | sirka textoveho obsahu, mezery mezi sekcemi, rozlozeni hlavicky a paticky, styl menu, slider, vypis clanku, karta clanku, newsletter |
 | Rozlozeni | **Kategorie na hlavni strance** — osm podob: Dlazdice, Karty, Vodorovne posouvani, Motion carousel, Motion dlazdice, Reflektor, Coverflow, Mozaika. Nese ji preset, ale sekce si ji muze pretlacit sama (viz nize) |
 | Pozadi | obrazek na pozadi vcetne prizpusobeni, chovani pri scrollu a tmaveho prekryvu |
-| Animace | intenzita postupneho zobrazovani obsahu pri scrollovani |
+| Animace | intenzita postupneho zobrazovani obsahu pri scrollovani a spolecne casovani: **zpozdeni** (zadne / kratke / stredni / dlouhe), **prubeh** (plynuly / zpomaleny dojezd / s presahem / rovnomerny) a **rozestup** postupne se objevujicich polozek (tesny / stredni / volny) |
+
+**Druh animace pri doscrollovani** (bez animace, prolnuti, zdola, zleva, zprava,
+priblizeni, poloviny ze stran, polozky postupne) se voli u kazdeho bloku stranky
+(pole "Animace") a u kazde sekce hlavni stranky v jejim editoru; Design webu ani
+preset ho nenese. "Poloviny ze stran" maji jen sloupce (presne dva) a uvod
+s obrazkem vedle textu, "polozky postupne" mrizky karet a seznamy.
 
 ### Umi, ale NE tady — na vlastni strance sekce
 
@@ -348,6 +354,12 @@ ostatni zahodi. `customJs`, ktery by font pridal dynamicky, to nepokryje.
                                  stranek a clanku, ne celeho obsahu; prebije ji
                                  "Sirka obsahu" nastavena primo u stranky)
 --reveal-distance / --reveal-duration / --reveal-scale
+--reveal-delay / --reveal-easing / --reveal-stagger
+                                 (zpozdeni, prubeh a rozestup animaci; volbu
+                                 u bloku nese atribut data-anim="none|fade|up|
+                                 left|right|zoom|split|stagger" na obalu bloku
+                                 nebo sekce, bez nej plati vychozi; behem
+                                 animace se hybe jen opacity / translate / scale)
 ```
 
 Uplny seznam s popisem je rozbalovaci **primo pod editorem** v zalozce

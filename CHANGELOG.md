@@ -7,6 +7,10 @@ platformy.
 Format radku: `datum — verze platformy — co se zmenilo v nastaveni — co se
 zmenilo v navodu`.
 
+## 2026-12-05 — 1.1.10+ — Animace pri scrollovani: casovani a volba u bloku a sekci
+
+- Design → Animace ma nove zpozdeni, prubeh a rozestup; u kazdeho bloku stranky a sekce hlavni stranky se voli druh animace (mimo Design webu, preset ho nenese). V navodu pribyly promenne `--reveal-delay`, `--reveal-easing`, `--reveal-stagger` a atribut `data-anim`.
+
 ## 2026-12-04 — 1.1.9+ — Menu: polozka jen jako tlacitko, upresneni trid
 
 - Volba „Položka s podpoložkami je jen tlačítko“ vykresli polozku jako `<button class="menu-item">`; vlastni CSS ma cilit `.main-menu .menu-item`, ne `.main-menu a`. V navodu doplneny tridy `menu--mega`, `menu--animated` a promenna `--submenu-inset`; `.submenu-card` nese i seznam na telefonu.

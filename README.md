@@ -55,7 +55,10 @@ Rozpoznas to podle toho, ze na strance "Design webu" najdes:
 - v "Rozlozeni casti webu" u pole **Kategorie na hlavni strance** osm
   moznosti vcetne *Motion carousel* a *Coverflow*, a na strance "Hlavni stranka →
   Kategorie na hlavni strance" skupiny **Zobrazeni a rozlozeni**, **Nadpis
-  sekce** a **Pohyb a ovladani** (pribylo v 1.0.37).
+  sekce** a **Pohyb a ovladani** (pribylo v 1.0.37),
+- ve skupine **Animace** pole pro zpozdeni, prubeh a rozestup a u bloku stranky
+  pole **Animace** (pribylo po 1.1.10; bez nich neplati cast navodu o casovani
+  a `data-anim`).
 
 V aktualnim formulari jsou polozky v zalozce **Obsah a zverejneni**, text
 nadpisu v **Nadpis sekce** a volby pohybu se ukazuji podle rozlozeni.
