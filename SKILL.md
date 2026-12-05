@@ -580,6 +580,8 @@ administrace **Zalozit z nich stranku**; do existujici stranky se sekce vlozi
 tlacitkem **Vlozit sekce z presetu**. Nic se neulozi bez ulozeni stranky.
 V nahledu stoji na miste chybejiciho obrazku ramecek
 `.block-image-placeholder` s doporucenymi rozmery; zverejneny web ho nema.
+Ktere bloky preset nese, ukaze rozbalovaci radek **Bloky ve stavbe stranky** na
+karte presetu, v detailu presetu i v okne importu.
 
 > Preset ze souboru muze nest cizi CSS/JS, ktery se po pouziti spusti na webu.
 > Importuj jen soubory z duveryhodneho zdroje — administrace na to pri importu

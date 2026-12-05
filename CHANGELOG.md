@@ -10,6 +10,7 @@ zmenilo v navodu`.
 ## 2026-12-05 — 1.1.10+ — Preset muze nest stavbu uvodni stranky
 
 - Pri ulozeni presetu lze prilozit stavbu uvodni stranky (jen typy a rozlozeni bloku, bez obsahu) a po pouziti z ni zalozit stranku. Navod popisuje postup v casti 7 a novou tridu `.block-image-placeholder` (ramecek misto chybejiciho obrazku, jen v nahledu).
+- 2026-12-06: karta presetu, detail presetu a okno importu ukazuji rozbalovaci seznam bloku, ktere preset nese. Navod to zminuje v casti 7.
 
 ## 2026-12-05 — 1.1.10+ — Animace pri scrollovani: casovani a volba u bloku a sekci
 
