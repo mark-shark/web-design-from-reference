@@ -583,6 +583,14 @@ V nahledu stoji na miste chybejiciho obrazku ramecek
 Ktere bloky preset nese, ukaze rozbalovaci radek **Bloky ve stavbe stranky** na
 karte presetu, v detailu presetu i v okne importu.
 
+Od 2026-12-06 stavba nese i zapnute sekce hlavni stranky: **Slidery a bannery**,
+**Kategorie na hlavni strance**, **Aktualni clanky** a **Logo carousel**
+(rozlozeni, poradi, pocet polozek; obchod a socialni site ne). Po pouziti presetu
+je nastavi tlacitko **Nastavit sekce uvodu podle presetu** - po potvrzeni se
+zapisi hned. Existujici slidy, kategorie a loga se nemeni; prazdna sekce dostane
+vychozi polozky bez obrazku. Sekce se radi nad nebo pod stranku zalozenou
+z presetu, presne prokladani mezi vice strankami se neprenasi.
+
 > Preset ze souboru muze nest cizi CSS/JS, ktery se po pouziti spusti na webu.
 > Importuj jen soubory z duveryhodneho zdroje — administrace na to pri importu
 > upozorni.
